@@ -7,3 +7,5 @@ These are the things what I've learnt so far.
 3.git commit -m <msg>
 4.git push origin main
 5.git rm --cached <file>
+
+'work in progess'
