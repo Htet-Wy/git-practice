@@ -1,0 +1,8 @@
+Hello! My name is Htet Wai Yan and I am learning about git currently.
+
+These are the things what I've learnt so far.
+
+1.git status
+2.git add <commit>
+3.git commit -m <msg>
+4.git push origin main
