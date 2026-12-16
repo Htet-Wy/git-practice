@@ -1,0 +1,4 @@
+Step 1: Build a new home page
+Step 2: Build a new navigation
+Step 3: Build hero section
+Step 4: Finish home page
